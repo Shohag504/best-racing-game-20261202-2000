@@ -1,0 +1,40 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10160f;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #4d8a3f;
+}
+
+.hint {
+  color: #9db894;
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+}
+
+.hint code {
+  color: #ffd23f;
+  background: rgba(255, 210, 63, 0.12);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
